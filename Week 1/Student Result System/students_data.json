@@ -1,0 +1,41 @@
+[
+  {
+    "student_id": "1",
+    "name": "usman",
+    "class_section": "E",
+    "roll_number": "F23-1471",
+    "marks": {
+      "English": 89.0,
+      "Mathematics": 88.0,
+      "Computer Science": 90.0,
+      "Physics": 78.0,
+      "Chemistry": 67.0
+    }
+  },
+  {
+    "student_id": "F23",
+    "name": "manii",
+    "class_section": "A",
+    "roll_number": "F231231",
+    "marks": {
+      "English": 99.0,
+      "Mathematics": 48.0,
+      "Computer Science": 36.0,
+      "Physics": 99.0,
+      "Chemistry": 100.0
+    }
+  },
+  {
+    "student_id": "23",
+    "name": "yaman",
+    "class_section": "e",
+    "roll_number": "2345",
+    "marks": {
+      "English": 33.0,
+      "Mathematics": 99.0,
+      "Computer Science": 98.0,
+      "Physics": 88.0,
+      "Chemistry": 76.0
+    }
+  }
+]
